@@ -11,7 +11,7 @@ Welcome to the Algo Thinking wiki!
 משחק חשיבה שבו השחקן לומד חלק ממאפייני התכנות בסביבה של פתירת חידות. חלק מהחידות יהיו מציאת דרך במבוך, חישובים פשוטים עד מסובכים, סוגי משתנים, לולאות ועוד
 המשחק יהיה בדפדפן/ טלפון
 
-שימו כאן ציור-מסך המתאר את המשחק כפי שאתם רואים אותו בדמיון שלכם.
+
 <img src="https://github.com/Game-Dev-Baram-Chahine/algo-thinking/blob/main/pics/algo-thinking-1.png" width="300" height="700"/>
 
 ---
@@ -39,6 +39,7 @@ Welcome to the Algo Thinking wiki!
 *	תהליך הסיום של המשחק – צבירת ניקוד בכל השלבים, וכניסה לטבלת הטובים ביותר.
 
 השחקן ילמד על התהליכים במהלך המשחק בדרך שבה יוצג לו השאלות
+<img src="https://github.com/Game-Dev-Baram-Chahine/algo-thinking/blob/main/pics/algo-thinking-shortest.png" width="300" height="700"/>
 
 ### 4. חוקים
 
