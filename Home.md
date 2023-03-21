@@ -39,6 +39,7 @@ Welcome to the Algo Thinking wiki!
 *	תהליך הסיום של המשחק – צבירת ניקוד בכל השלבים, וכניסה לטבלת הטובים ביותר.
 
 השחקן ילמד על התהליכים במהלך המשחק בדרך שבה יוצג לו השאלות
+
 <img src="https://github.com/Game-Dev-Baram-Chahine/algo-thinking/blob/main/pics/algo-thinking-shortest.png" width="300" height="700"/>
 
 ### 4. חוקים
@@ -68,6 +69,8 @@ Welcome to the Algo Thinking wiki!
 ### 7. גבולות
 
 העולם סגור, כמות החידות מוגבלת, החידות וסוגי החידות מוצגים במסך הראשי
+
+<img src="https://github.com/Game-Dev-Baram-Chahine/algo-thinking/blob/main/pics/algo-thinking-1%20(1).png" width="300" height="700"/>
 
 ### 8. תוצאות
 
