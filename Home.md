@@ -12,6 +12,7 @@ Welcome to the Algo Thinking wiki!
 המשחק יהיה בדפדפן/ טלפון
 
 שימו כאן ציור-מסך המתאר את המשחק כפי שאתם רואים אותו בדמיון שלכם.
+<img src="https://github.com/Game-Dev-Baram-Chahine/algo-thinking/blob/main/pics/algo-thinking-1.png" width="300" height="700"/>
 
 ---
 
